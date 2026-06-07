@@ -1,0 +1,5 @@
+name: dailyreport
+version: 0.1.0
+description: "Workflow commands for daily inspection reports."
+author: Hermes Agent
+kind: standalone
